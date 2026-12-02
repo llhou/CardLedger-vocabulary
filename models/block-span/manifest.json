@@ -1,0 +1,16 @@
+{
+  "charVocabSize": 4220,
+  "endTemperature": 3.050183057785034,
+  "files": {
+    "Data/com.apple.CoreML/model.mlmodel": "95e083fda87e78d798b259f40b27fae8c8962f36dc165cc311769b7a3d2e256b",
+    "Data/com.apple.CoreML/weights/weight.bin": "60cd929ec61fadf952fbf07609ae670a28fd69303eecb5d15f359fd9eac0115d",
+    "Manifest.json": "b13c645f769341e434a297fe2968490d89840e6e231ff67d6f53b1c300a4f942"
+  },
+  "layoutCharSchemaVersion": 3,
+  "maxChars": 64,
+  "modelID": "block-span-v1-20261202-1638-393b",
+  "spanSchemaVersion": 1,
+  "startTemperature": 2.720211982727051,
+  "trimThreshold": 0.9,
+  "version": 1796200726
+}
