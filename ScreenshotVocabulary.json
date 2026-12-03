@@ -1,6 +1,6 @@
 {
   "_说明": "截屏识别用到的关键词都在这里。改这个文件即可支持新的平台、按钮或字段标签；数组顺序就是匹配优先级。规则对象：any 任一出现即命中；allOfAny 是「每组至少出现一个」；ignoreCase 忽略大小写；noneOf 里任一出现则整条规则不命中。",
-  "version": 12,
+  "version": 13,
   "sourceAppRules": [
     {
       "name": "微信支付",
@@ -266,6 +266,11 @@
     },
     {
       "marker": "今日下单交易快照",
+      "sourceApp": "淘宝",
+      "orderPlatform": "淘宝"
+    },
+    {
+      "marker": "淘金币",
       "sourceApp": "淘宝",
       "orderPlatform": "淘宝"
     }
@@ -1241,7 +1246,8 @@
       "发出的红包",
       "收到的红包",
       "（个人）",
-      "(个人)"
+      "(个人)",
+      "-自动转入"
     ],
     "merchantTrailingBadges": [
       "五星好店",
