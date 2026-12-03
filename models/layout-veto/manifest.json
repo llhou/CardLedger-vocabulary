@@ -10,11 +10,11 @@
     "cancelledOrClosed",
     "snapshotOrNone"
   ],
-  "eventTemperature": 3.0685195922851562,
+  "eventTemperature": 3.104358673095703,
   "files": {
-    "Data/com.apple.CoreML/model.mlmodel": "a464d8318a1a956b56cd6bb42054bfe71e5960f45ef24e677a5a41942d26b1af",
-    "Data/com.apple.CoreML/weights/weight.bin": "313b6dcfe38a8c937e3dd1938239c7889f80fb3d535df9cbe3e829fd3f99ac20",
-    "Manifest.json": "b64627f36997e5812aa00dfaf398c6f912a8b353a7ac4941aa3ef4e9ce18ecf9"
+    "Data/com.apple.CoreML/model.mlmodel": "ec2012d31d9aae07ad2b207eeb0b08c0517dc4e07b876e2b093e87f179ddd791",
+    "Data/com.apple.CoreML/weights/weight.bin": "3a0ccd839f05cff50466540d487cd842f6d6ce2a67492172e6357fde9b987a09",
+    "Manifest.json": "dde5e51628735c5207b2ff43f2c88e484243b659e50727e4c5fc25ae7db6a28e"
   },
   "layoutKinds": [
     "singleDetail",
@@ -23,8 +23,8 @@
     "nonBilling"
   ],
   "layoutSchemaVersion": 3,
-  "layoutTemperature": 3.4552407264709473,
-  "modelID": "layout-v3-20261202-1609-861s",
+  "layoutTemperature": 3.626904249191284,
+  "modelID": "layout-v3-20261203-2205-880s",
   "roleNames": [
     "mainAmount",
     "otherAmount",
@@ -37,8 +37,8 @@
     "promo",
     "other"
   ],
-  "roleTemperature": 3.5834057331085205,
+  "roleTemperature": 3.26697039604187,
   "trainingRoleSchemaVersion": 1,
-  "version": 1796198994,
+  "version": 1796306746,
   "vetoThreshold": 0.9
 }
