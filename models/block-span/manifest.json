@@ -1,16 +1,16 @@
 {
   "charVocabSize": 4220,
-  "endTemperature": 3.1193666458129883,
+  "endTemperature": 2.950867176055908,
   "files": {
-    "Data/com.apple.CoreML/model.mlmodel": "92c231516270f0c0679ad5b05e5c8585b0c62ce929553fbed7e205cc8e7cd21e",
-    "Data/com.apple.CoreML/weights/weight.bin": "1f8570b06936449f7f2317a50449e6faef97954d92df15fb121d8874a4b30522",
-    "Manifest.json": "52700fa6d4f4a4cdab3c84f3796e237b00296d7fa8564d2d9dbe91b6defb4094"
+    "Data/com.apple.CoreML/model.mlmodel": "08e9c53169054ae1573457978007970ca114926c62eba924dfeee99bd7b07f51",
+    "Data/com.apple.CoreML/weights/weight.bin": "d4d5db6674661a2d3a6d10acfa109fc8bfe55154eb69fafeee337c5edd389dbc",
+    "Manifest.json": "21bd32a9fc06c024bad2b25192973e8cc2ce7820cc37d2b27f574073e90bbb6f"
   },
   "layoutCharSchemaVersion": 3,
   "maxChars": 64,
-  "modelID": "block-span-v2-20261202-2337-405b",
+  "modelID": "block-span-v2-20261203-0229-406b",
   "spanSchemaVersion": 2,
-  "startTemperature": 2.649200439453125,
+  "startTemperature": 2.5479774475097656,
   "trimThreshold": 0.9,
-  "version": 1796225879
+  "version": 1796236148
 }
